@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workshop registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>Brindavan College of Engineering</header>
+  <small>BCSL504 • STUDENT WORKSHOPS</small>
+  <h1>Workshop registration</h1>
+  <p>Complete all fields to generate a printable summary.</p>
+  <form action="submit.php" method="post">
+    <label>Full name
+      <input name="student" required maxlength="80">
+    </label>
+    <label>University Seat Number (USN)
+      <input name="usn" required pattern="[A-Za-z0-9]{10}" maxlength="10"
+             title="Enter 10 letters or digits">
+    </label>
+    <label>Mobile number
+      <input type="tel" name="phone" inputmode="numeric" required
+             pattern="[0-9]{10}" maxlength="10" title="Enter 10 digits">
+    </label>
+    <label>Email
+      <input type="email" name="email" required>
+    </label>
+    <label>Workshop
+      <select name="topic" required>
+        <option value="">Choose a workshop</option>
+        <option>Web design</option>
+        <option>PHP fundamentals</option>
+      </select>
+    </label>
+    <p id="note" aria-live="polite"></p>
+    <button>Submit application</button>
+  </form>
+</main>
+<script src="jquery.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
